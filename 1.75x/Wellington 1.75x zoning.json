@@ -1,0 +1,223 @@
+{
+ "about": "Zoning plan for a saved Wellington city (not the map). Made by scripts/make_zoning.py; applied in a city with scripts/make_zoning.py --apply, which sends the mod's zoneapply command.",
+ "made": "2026-12-07 09:04",
+ "map": {
+  "name": "1.75x",
+  "lat": -41.3056,
+  "lon": 174.785,
+  "scale": 1.75
+ },
+ "raster": {
+  "file": "cache/zoning/zones_8m.1.75x.bin",
+  "n": 2160,
+  "cell_m": 8.0,
+  "west_x": -8640.0,
+  "north_z": 8640.0,
+  "layout": "header line 'WZONES n cell west_x north_z', then n*n bytes; row 0 is the north edge, column 0 the west; the cell at row r, column c covers x from west_x + c*cell and z down from north_z - r*cell"
+ },
+ "codes": {
+  "0": "leave",
+  "2": "ResidentialLow",
+  "3": "ResidentialHigh",
+  "4": "CommercialLow",
+  "5": "CommercialHigh",
+  "6": "Industrial",
+  "7": "Office"
+ },
+ "settings": {
+  "window_m": 52.0,
+  "window_game_m": 91.0,
+  "landuse_lean_far": 0.04,
+  "point_floor_m2": 120.0,
+  "res_high_far": 0.55,
+  "res_high_levels": 3.5,
+  "com_high_far": 0.7,
+  "com_high_levels": 3.0,
+  "office_levels": 4.0,
+  "min_far": 0.02,
+  "note": "window_m and point_floor_m2 are real sizes; on a scaled map the window is window_m x scale game metres across and a point stands for point_floor_m2 x scale squared game square metres, so the floor area ratios are the real ones"
+ },
+ "sources": {
+  "landuse_polygons": {
+   "residential": 914,
+   "retail": 97,
+   "commercial": 63,
+   "industrial": 61,
+   "public": 3911
+  },
+  "buildings": {
+   "house": 9212,
+   "residential": 221,
+   "apartments": 543,
+   "commercial": 614,
+   "office": 122,
+   "industrial": 227,
+   "public": 707,
+   "untagged": 36305
+  },
+  "building_footprint_sq_km": {
+   "house": 5.077,
+   "residential": 0.192,
+   "apartments": 0.851,
+   "commercial": 1.395,
+   "office": 0.411,
+   "industrial": 0.39,
+   "public": 1.614,
+   "untagged": 18.599
+  },
+  "shop_points": 1589,
+  "office_points": 132
+ },
+ "plan_sq_km": {
+  "ResidentialLow": 73.848,
+  "ResidentialHigh": 7.464,
+  "CommercialLow": 2.381,
+  "CommercialHigh": 2.874,
+  "Industrial": 3.251,
+  "Office": 1.224
+ },
+ "plan_cells": {
+  "ResidentialLow": 1153878,
+  "ResidentialHigh": 116619,
+  "CommercialLow": 37205,
+  "CommercialHigh": 44904,
+  "Industrial": 50793,
+  "Office": 19126
+ },
+ "near_built_roads": {
+  "roads": [
+   "1.75x/Wellington 1.75x residential roads.xml",
+   "1.75x/Wellington 1.75x residential railways.xml"
+  ],
+  "zoning_pieces": 17064,
+  "cells": {
+   "ResidentialLow": 403630,
+   "ResidentialHigh": 39613,
+   "CommercialLow": 15674,
+   "CommercialHigh": 17407,
+   "Industrial": 8259,
+   "Office": 6746
+  },
+  "zoned_cells": 1422525,
+  "within_reach_m": 36.0,
+  "zoned_cells_within_reach": 671010,
+  "note": "cells: 8 m cells within 32 m of the edge of a zoning ground piece in these files, less the carriageways; the game also clips blocks at junctions, so it gets fewer. zoned_cells_within_reach: the plan's zoned cells whose centres lie within within_reach_m of a zoning piece's centre line"
+ },
+ "test_areas": [
+  {
+   "name": "Te Aro",
+   "box": [
+    -1316,
+    1881,
+    -441,
+    2756
+   ],
+   "cells_near_built_roads": {
+    "ResidentialLow": 7,
+    "ResidentialHigh": 1960,
+    "CommercialLow": 148,
+    "CommercialHigh": 2030,
+    "Industrial": 50,
+    "Office": 365
+   },
+   "plan_sq_km": {
+    "ResidentialLow": 0.001,
+    "ResidentialHigh": 0.301,
+    "CommercialLow": 0.016,
+    "CommercialHigh": 0.351,
+    "Industrial": 0.005,
+    "Office": 0.047
+   }
+  },
+  {
+   "name": "Lambton Quay",
+   "box": [
+    -1667,
+    4053,
+    -967,
+    4753
+   ],
+   "cells_near_built_roads": {
+    "ResidentialLow": 76,
+    "ResidentialHigh": 729,
+    "CommercialLow": 42,
+    "CommercialHigh": 1786,
+    "Office": 781
+   },
+   "plan_sq_km": {
+    "ResidentialLow": 0.006,
+    "ResidentialHigh": 0.089,
+    "CommercialLow": 0.004,
+    "CommercialHigh": 0.254,
+    "Office": 0.102
+   }
+  },
+  {
+   "name": "Kilbirnie",
+   "box": [
+    1026,
+    -2464,
+    1901,
+    -1589
+   ],
+   "cells_near_built_roads": {
+    "ResidentialLow": 1822,
+    "ResidentialHigh": 286,
+    "CommercialLow": 669,
+    "CommercialHigh": 80
+   },
+   "plan_sq_km": {
+    "ResidentialLow": 0.257,
+    "ResidentialHigh": 0.052,
+    "CommercialLow": 0.088,
+    "CommercialHigh": 0.013
+   }
+  },
+  {
+   "name": "Rongotai",
+   "box": [
+    2022,
+    -4002,
+    3247,
+    -2777
+   ],
+   "cells_near_built_roads": {
+    "ResidentialLow": 3597,
+    "ResidentialHigh": 69,
+    "CommercialLow": 199,
+    "Industrial": 621
+   },
+   "plan_sq_km": {
+    "ResidentialLow": 0.622,
+    "ResidentialHigh": 0.023,
+    "CommercialLow": 0.059,
+    "CommercialHigh": 0.031,
+    "Industrial": 0.139
+   }
+  },
+  {
+   "name": "CentrePort",
+   "box": [
+    -438,
+    6400,
+    438,
+    7275
+   ],
+   "cells_near_built_roads": {
+    "ResidentialHigh": 129,
+    "CommercialLow": 34,
+    "CommercialHigh": 26,
+    "Industrial": 610,
+    "Office": 9
+   },
+   "plan_sq_km": {
+    "ResidentialLow": 0.004,
+    "ResidentialHigh": 0.033,
+    "CommercialLow": 0.003,
+    "CommercialHigh": 0.003,
+    "Industrial": 0.386,
+    "Office": 0.001
+   }
+  }
+ ]
+}

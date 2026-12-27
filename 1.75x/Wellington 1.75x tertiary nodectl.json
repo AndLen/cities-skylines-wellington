@@ -1,0 +1,4 @@
+{
+ "note": "Node Controller settings for the lane-by-lane splits and merges (lanesplit.py); game.py nodectl apply puts them on the built network",
+ "junctions": []
+}

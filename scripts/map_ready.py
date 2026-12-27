@@ -13,7 +13,7 @@ For each version: opens "Wellington <map> <version> (12 Dec final)" in the Map E
      shots/workshop/<map> <version>/, beside the counts of the last in-game check;
   6. takes the preview picture (644 x 360) and saves the map under a new name with Publish ticked
      (mapsave), so the game's New Game list shows it.
-Bare has no harbour, airport or streets, so 1 to 3 find nothing to do there. The game must be at the
+Maps with no harbour or airport get the plan's shipping lane and flight path first (lanes). The game must be at the
 main menu or in the Map Editor with only the bridge mod on (scripts/mods_on.py --only-bridge). Each map is opened in the same session.
 """
 import argparse
@@ -33,14 +33,20 @@ ROOT = game.ROOT
 VERSIONS = ["residential", "tertiary", "secondary", "primary", "bare"]
 SHOWN = {"residential": "all streets", "tertiary": "tertiary roads", "secondary": "secondary roads",
          "primary": "primary roads", "bare": "rail only"}
-START = {"1.5x": (2, 3)}                         # Lambton Quay and the waterfront
-ROADS = (3960, 8480, 330, 0, 45)                      # the bare map's road stubs at the north edge
+START = {"1.5x": (2, 3), "1.75x": (1, 4), "1.2x": (1, 2), "true scale": (0, 1)}      # the square with Lambton Quay
+# the bare maps' road stubs at the map's edge
+ROADS = {"1.5x": (3960, 8480, 330, 0, 45), "1.75x": (600, 8500, 330, 0, 45), "1.2x": (7430, 8560, 330, 0, 45),
+         "true scale": (870, 8560, 330, 0, 45)}
 # SH2 southbound's nodes at 1.5x, moved 2.5 m off the northbound side: Highway is wider than the
 # Two Lane Highway it replaces, and the two decks pressed 1.1 m into each other
-APART = [(4052.7, 8558.6), (4031.4, 8540.4), (3976.2, 8493.4), (3920.9, 8447.1), (3878.9, 8411.7), (3872.1, 8406.0)]
-VIEW = {"1.5x": (300, 2600, 1600, 215, 10)}      # x, z, distance, yaw, pitch of the preview picture
+APART = {"1.5x": [(4052.7, 8558.6), (4031.4, 8540.4), (3976.2, 8493.4), (3920.9, 8447.1), (3878.9, 8411.7), (3872.1, 8406.0)]}
+VIEW = {"1.5x": (300, 2600, 1600, 215, 10), "1.75x": (-111, 4350, 1867, 215, 10),
+        "1.2x": (-1080, 400, 1280, 215, 10), "true scale": (-2992, -1477, 1067, 215, 10)}      # x, z, distance, yaw, pitch of the preview picture
 EDGE = 8600.0
 SWAP = {"Ship Path": "Ship Connection Path", "Airplane Path": "Airplane Connection Path"}
+
+# the last saves of each scale (1.75x's files didn't change in the final batch of 12 December)
+SOURCE = {"1.5x": " (12 Dec final)", "1.75x": " (12 Dec)", "1.2x": " (12 Dec final)", "true scale": " (12 Dec final)"}
 
 
 def say(line):
@@ -64,6 +70,30 @@ def dump(path):
     return json.load(open(path, encoding="utf-8-sig"))
 
 
+def lanes(d, m):
+    """The shipping lane and flight path of the map's harbour plan (make_harbour.py), where the map
+    has none. Only the Map Editor can lay them, so without them no harbour or airport the player
+    builds could ever get a ship or an aeroplane."""
+    if any(s["prefab"] in ("Ship Path", "Airplane Path") for s in d["segments"]):
+        return d, 0
+    import make_harbour
+    plan = json.load(open(m.base + " harbour.json", encoding="utf-8"))
+    n = 0
+    for p in plan["paths"]:
+        # a leg with land too near is left out, as the game's own tool would refuse it (Bluebridge)
+        if p["net"] == "Ferry Path" or (p.get("needClear") and p["leastClear"] < p["needClear"]):
+            continue
+        r = game.ok(game.send(make_harbour.path_lines(p, False), timeout=120))
+        if not r.get("newSegments") and p["net"] == "Ship Path" and " to " in p["name"]:
+            say(f"  {p['name']} left out: {r.get('error')}")       # a side leg; nothing hangs on it
+            continue
+        if not r.get("newSegments"):
+            raise RuntimeError(f"{p['name']} was not laid: {r}")
+        n += len(r["newSegments"])
+    say(f"  shipping lane and flight path laid, {n} pieces")
+    return None, n
+
+
 def swap_edges(d):
     n = 0
     for s in d["segments"]:
@@ -77,21 +107,74 @@ def swap_edges(d):
     return n
 
 
-def base_game_roads(d):
+def base_game_roads(d, apart):
     """The bare map's road stubs in the base game's highway, so that map needs no DLC at all."""
     n = 0
     for s in d["segments"]:
-        if s["prefab"].startswith("Two Lane Highway"):
-            r = game.ok(game.send([f"netinfoset {s['id']} {s['prefab'].replace('Two Lane Highway', 'Highway')}"]))
+        if s["prefab"].startswith(("Two Lane Highway", "Four Lane Highway")):
+            r = game.ok(game.send([f"netinfoset {s['id']} {s['prefab'].split(' ', 2)[2]}"]))
             if "Connection" in s["prefab"] and not any(x["outside"] and x["building"] for x in r["nodes"]):
                 raise RuntimeError(f"{s['id']} at the edge has no outside connection: {r}")
             n += 1
-    move = [q["id"] for q in d["nodes"] if any(math.hypot(q["pos"][0] - x, q["pos"][2] - z) < 0.5 for x, z in APART)]
-    if len(move) != len(APART):
-        raise RuntimeError(f"found {len(move)} of the {len(APART)} SH2 nodes to move")
-    game.ok(game.send(["movenode " + " ".join(f"{i} 1.6 -1.92" for i in move)]))
-    say(f"  {n} Two Lane Highway pieces are now the base game's Highway")
+    move = [q["id"] for q in d["nodes"] if any(math.hypot(q["pos"][0] - x, q["pos"][2] - z) < 0.5 for x, z in apart)]
+    if len(move) != len(apart):
+        raise RuntimeError(f"found {len(move)} of the {len(apart)} SH2 nodes to move")
+    if move:
+        game.ok(game.send(["movenode " + " ".join(f"{i} 1.6 -1.92" for i in move)]))
+    say(f"  {n} Mass Transit highway pieces are now the base game's Highway")
     return n
+
+
+APART_BY = 22.4          # metres between the centre lines of two Highways side by side (each 22 m wide)
+
+
+def spread(d):
+    """Moves the two directions of each road stub apart where they are nearer than two Highways
+    need, half each. A node on the map's edge slides along the edge, so it stays on it."""
+    N = {n["id"]: (n["pos"][0], n["pos"][2]) for n in d["nodes"]}
+    segs = [(s["a"], s["b"]) for s in d["segments"] if s["prefab"] in ("Highway", "Highway Connection")]
+    link = {}
+    for a, b in segs:
+        link.setdefault(a, set()).add(b)
+        link.setdefault(b, set()).add(a)
+    line = {}                                   # node -> which stub it is in
+    for k in link:
+        todo = [k] if k not in line else []
+        while todo:
+            q = todo.pop()
+            if q not in line:
+                line[q] = k
+                todo += link[q]
+    move = []
+    for q in line:
+        x, z = N[q]
+        near = None
+        for a, b in segs:
+            if line[a] == line[q]:
+                continue
+            (ax, az), (bx, bz) = N[a], N[b]
+            ux, uz = bx - ax, bz - az
+            t = max(0.0, min(1.0, ((x - ax) * ux + (z - az) * uz) / (ux * ux + uz * uz)))
+            px, pz = x - ax - t * ux, z - az - t * uz
+            L = math.hypot(ux, uz)
+            # the distance square to the other line, also where that line ends a little short of q
+            side = abs((x - ax) * uz - (z - az) * ux) / L
+            if math.hypot(px, pz) < 40 and (near is None or math.hypot(px, pz) < near[0]):
+                sign = 1 if (x - ax) * uz - (z - az) * ux > 0 else -1
+                near = (math.hypot(px, pz), side, sign * uz / L, -sign * ux / L)
+        if not near or near[1] >= APART_BY:
+            continue
+        by, nx, nz = (APART_BY - near[1]) / 2, near[2], near[3]
+        if abs(z) > EDGE - 1:
+            dx, dz = by / nx, 0.0
+        elif abs(x) > EDGE - 1:
+            dx, dz = 0.0, by / nz
+        else:
+            dx, dz = by * nx, by * nz
+        move.append((q, dx, dz))
+    if move:
+        game.ok(game.send(["movenode " + " ".join(f"{q} {dx:.2f} {dz:.2f}" for q, dx, dz in move)]))
+        say(f"  {len(move)} nodes moved to part the two directions, {max(math.hypot(a, b) for _, a, b in move):.1f} m at most")
 
 
 def join_runway(d):
@@ -159,7 +242,7 @@ def picture(name, view, path):
 
 
 def one(a, m, v):
-    src = f"Wellington {a.map} {v}{a.source}"
+    src = f"Wellington {a.map} {v}{a.source or SOURCE[a.map]}"
     out = os.path.join(game.SHOTS, "workshop", f"{a.map} {v}")
     os.makedirs(out, exist_ok=True)
     say(f"== {a.map} {v}: opening \"{src}\"")
@@ -169,13 +252,17 @@ def one(a, m, v):
     d = dump(os.path.join(out, "before.json"))
     say(f"  {len(d['segments'])} pieces")
     say("== ship and aeroplane connections")
+    d, laid = lanes(d, m)
+    d = d or dump(os.path.join(out, "before.json"))
     n = swap_edges(d)
     n += join_runway(d)
     if v == "bare":
         say("== roads without Mass Transit")
-        picture(v, ROADS, os.path.join(out, "roads before.png"))
-        base_game_roads(d)
-        picture(v, ROADS, os.path.join(out, "roads after.png"))
+        picture(v, ROADS[a.map], os.path.join(out, "roads before.png"))
+        base_game_roads(d, APART.get(a.map, []))
+        if a.map not in APART:
+            spread(dump(os.path.join(out, "dump.json")))
+        picture(v, ROADS[a.map], os.path.join(out, "roads after.png"))
     else:
         say("== lanes")
         mid = os.path.join(out, "dump.json")
@@ -215,6 +302,8 @@ def one(a, m, v):
     q = game.ok(game.send(["mapreqs"], timeout=120))
     json.dump(q, open(os.path.join(out, "mapreqs.json"), "w"), indent=1)
     say("  " + json.dumps({k: q[k] for k in q if k not in ("ok", "buildings")}))
+    if not (q["ship"][0] and q["ship"][1] and q["plane"][0] and q["plane"][1]):
+        raise RuntimeError("no ship or aeroplane connection")
     if not q["publishable"]:
         raise RuntimeError("the game would not allow Publish")
     game.ok(game.send(["fps 30"]))
@@ -231,7 +320,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--map", choices=list(START), default="1.5x")
     ap.add_argument("--versions", default=",".join(VERSIONS))
-    ap.add_argument("--source", default=" (12 Dec final)")
+    ap.add_argument("--source", default="", help="suffix of the saved maps to finish")
     ap.add_argument("--suffix", default=" (Workshop)")
     ap.add_argument("--no-save", action="store_true")
     a = ap.parse_args()
