@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+cache/
+shots/
+mod/build/
+mod/build-check/
+.made_by_make_release

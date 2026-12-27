@@ -1,0 +1,1110 @@
+{
+ "seaLevel": 40.0,
+ "heightmap": "1.5x/Wellington 1.5x with roads.png",
+ "prefabsFromGame": true,
+ "buildings": [
+  {
+   "name": "Interislander terminal",
+   "role": "passenger harbour",
+   "osm": "node/1736877436",
+   "real": [
+    740.9,
+    5743.0
+   ],
+   "prefab": "Harbor",
+   "prefabConfirmed": true,
+   "size": [
+    15,
+    8
+   ],
+   "mode": "shore",
+   "warnings": [
+    "nearest built road or railway 92 m from the front: a road is needed"
+   ],
+   "ref": [
+    768.0,
+    5824.0
+   ],
+   "x": 772.8,
+   "z": 5815.9,
+   "dx": 0.5144,
+   "dz": -0.8575,
+   "angle": 0.5403,
+   "angleDegrees": 31.0,
+   "moved": 80.0,
+   "corners": [
+    [
+     704.8,
+     5812.5
+    ],
+    [
+     807.8,
+     5874.2
+    ],
+    [
+     840.7,
+     5819.4
+    ],
+    [
+     737.8,
+     5757.6
+    ]
+   ],
+   "checks": {
+    "backWater": 1.0,
+    "frontLand": 1.0,
+    "backDepth": 3.5,
+    "connection": [
+     828.3,
+     5723.3
+    ],
+    "connectionClear": 107.0,
+    "networkInLot": 0
+   },
+   "road": {
+    "front": [
+     754.2,
+     5846.8
+    ],
+    "nearestRoadOrRail": 91.8
+   },
+   "water": {
+    "approach": [
+     826.3,
+     5726.8
+    ],
+    "clear": 107.0,
+    "path": "Ship Path"
+   },
+   "join": null,
+   "reach": {
+    "box": [
+     -60.0,
+     60.0,
+     -40,
+     32.0
+    ],
+    "corners": [
+     [
+      700.7,
+      5819.4
+     ],
+     [
+      803.6,
+      5881.1
+     ],
+     [
+      840.7,
+      5819.4
+     ],
+     [
+      737.8,
+      5757.6
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Bluebridge terminal",
+   "role": "passenger harbour",
+   "osm": "node/6094592692",
+   "real": [
+    -3.5,
+    3118.0
+   ],
+   "prefab": "Harbor",
+   "prefabConfirmed": true,
+   "size": [
+    15,
+    8
+   ],
+   "mode": "shore",
+   "warnings": [
+    "land 32 m from where the ship connection starts (the game wants 50)",
+    "nearest built road or railway 194 m from the front: a road is needed"
+   ],
+   "ref": [
+    80.0,
+    3104.0
+   ],
+   "x": 84.5,
+   "z": 3104.9,
+   "dx": 0.9834,
+   "dz": 0.1817,
+   "angle": 1.7535,
+   "angleDegrees": 100.5,
+   "moved": 89.0,
+   "corners": [
+    [
+     64.0,
+     3040.1
+    ],
+    [
+     42.2,
+     3158.1
+    ],
+    [
+     105.1,
+     3169.7
+    ],
+    [
+     126.9,
+     3051.7
+    ]
+   ],
+   "checks": {
+    "backWater": 1.0,
+    "frontLand": 1.0,
+    "backDepth": 3.5,
+    "connection": [
+     190.7,
+     3124.5
+    ],
+    "connectionClear": 32.0,
+    "networkInLot": 0
+   },
+   "road": {
+    "front": [
+     49.1,
+     3098.3
+    ],
+    "nearestRoadOrRail": 194.1
+   },
+   "water": {
+    "approach": [
+     139.6,
+     3115.1
+    ],
+    "clear": 64.0,
+    "path": "Ship Path"
+   },
+   "join": null,
+   "reach": {
+    "box": [
+     -60.0,
+     60.0,
+     -40,
+     32.0
+    ],
+    "corners": [
+     [
+      56.1,
+      3038.6
+     ],
+     [
+      34.3,
+      3156.6
+     ],
+     [
+      105.1,
+      3169.7
+     ],
+     [
+      126.9,
+      3051.7
+     ]
+    ]
+   }
+  },
+  {
+   "name": "CentrePort container terminal",
+   "role": "container terminal",
+   "osm": "way/260387420",
+   "real": [
+    730.4,
+    3280.0
+   ],
+   "prefab": "Cargo Hub",
+   "prefabConfirmed": true,
+   "size": [
+    16,
+    8
+   ],
+   "mode": "shore",
+   "warnings": [
+    "nearest built road or railway 777 m from the front: a road is needed",
+    "its paths and sub-buildings span 176 m, wider than the 128 m lot"
+   ],
+   "ref": [
+    960.0,
+    3312.0
+   ],
+   "x": 968.4,
+   "z": 3313.3,
+   "dx": 0.9908,
+   "dz": 0.1356,
+   "angle": 1.7068,
+   "angleDegrees": 97.8,
+   "moved": 240.0,
+   "corners": [
+    [
+     945.4,
+     3245.5
+    ],
+    [
+     928.0,
+     3372.3
+    ],
+    [
+     991.4,
+     3381.0
+    ],
+    [
+     1008.8,
+     3254.2
+    ]
+   ],
+   "checks": {
+    "backWater": 1.0,
+    "frontLand": 1.0,
+    "backDepth": 4.1,
+    "connection": [
+     1075.4,
+     3327.9
+    ],
+    "connectionClear": 107.0,
+    "networkInLot": 0
+   },
+   "road": {
+    "front": [
+     932.7,
+     3308.4
+    ],
+    "nearestRoadOrRail": 777.0
+   },
+   "water": {
+    "approach": [
+     1071.5,
+     3327.4
+    ],
+    "clear": 107.0,
+    "path": "Ship Path"
+   },
+   "join": null,
+   "reach": {
+    "box": [
+     -88,
+     88,
+     -40,
+     48
+    ],
+    "corners": [
+     [
+      940.7,
+      3220.7
+     ],
+     [
+      916.8,
+      3395.0
+     ],
+     [
+      1004.0,
+      3407.0
+     ],
+     [
+      1027.9,
+      3232.6
+     ]
+    ]
+   }
+  },
+  {
+   "name": "CentrePort Aotea Quay",
+   "role": "cargo harbour",
+   "osm": "way/1021605130",
+   "real": [
+    697.3,
+    3814.6
+   ],
+   "prefab": "Cargo Harbor",
+   "prefabConfirmed": true,
+   "size": [
+    15,
+    8
+   ],
+   "mode": "shore",
+   "warnings": [
+    "nearest built road or railway 397 m from the front: a road is needed"
+   ],
+   "ref": [
+    880.0,
+    3840.0
+   ],
+   "x": 890.7,
+   "z": 3842.9,
+   "dx": 0.9673,
+   "dz": 0.2535,
+   "angle": 1.8271,
+   "angleDegrees": 104.7,
+   "moved": 195.0,
+   "corners": [
+    [
+     874.9,
+     3776.8
+    ],
+    [
+     844.5,
+     3892.9
+    ],
+    [
+     906.4,
+     3909.1
+    ],
+    [
+     936.8,
+     3793.0
+    ]
+   ],
+   "checks": {
+    "backWater": 1.0,
+    "frontLand": 1.0,
+    "backDepth": 3.5,
+    "connection": [
+     995.2,
+     3870.3
+    ],
+    "connectionClear": 107.0,
+    "networkInLot": 0
+   },
+   "road": {
+    "front": [
+     855.9,
+     3833.8
+    ],
+    "nearestRoadOrRail": 397.4
+   },
+   "water": {
+    "approach": [
+     991.3,
+     3869.3
+    ],
+    "clear": 107.0,
+    "path": "Ship Path"
+   },
+   "join": null,
+   "reach": {
+    "box": [
+     -60.0,
+     60.0,
+     -40,
+     32
+    ],
+    "corners": [
+     [
+      867.2,
+      3774.8
+     ],
+     [
+      836.8,
+      3890.8
+     ],
+     [
+      906.4,
+      3909.1
+     ],
+     [
+      936.8,
+      3793.0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Queens Wharf ferry",
+   "role": "ferry stop",
+   "osm": "node/10945835594",
+   "real": [
+    -317.2,
+    2555.2
+   ],
+   "prefab": "Ferry Pier",
+   "prefabConfirmed": true,
+   "size": [
+    4,
+    6
+   ],
+   "mode": "shore",
+   "warnings": [
+    "nearest built road or railway 120 m from the front: a road is needed"
+   ],
+   "ref": [
+    -336.0,
+    2592.0
+   ],
+   "x": -314.6,
+   "z": 2583.1,
+   "dx": 0.922,
+   "dz": -0.3871,
+   "angle": 1.1733,
+   "angleDegrees": 67.2,
+   "moved": 28.0,
+   "corners": [
+    [
+     -343.0,
+     2577.7
+    ],
+    [
+     -330.6,
+     2607.2
+    ],
+    [
+     -286.3,
+     2588.6
+    ],
+    [
+     -298.7,
+     2559.1
+    ]
+   ],
+   "checks": {
+    "backWater": 1.0,
+    "frontLand": 1.0,
+    "backDepth": 3.5,
+    "connection": [
+     -255.6,
+     2558.4
+    ],
+    "connectionClear": 48.0,
+    "networkInLot": 0
+   },
+   "road": {
+    "front": [
+     -340.5,
+     2594.0
+    ],
+    "nearestRoadOrRail": 120.5
+   },
+   "water": {
+    "approach": [
+     -277.8,
+     2567.7
+    ],
+    "clear": 48.0,
+    "path": "Ferry Path"
+   },
+   "join": "Ferry Path",
+   "reach": {
+    "box": [
+     -24,
+     24,
+     -32,
+     24.0
+    ],
+    "corners": [
+     [
+      -353.4,
+      2573.4
+     ],
+     [
+      -334.9,
+      2617.7
+     ],
+     [
+      -283.2,
+      2596.0
+     ],
+     [
+      -301.8,
+      2551.7
+     ]
+    ]
+   }
+  },
+  {
+   "name": "East by West depot",
+   "role": "ferry depot",
+   "osm": "way/970853360",
+   "real": [
+    -316.8,
+    2729.6
+   ],
+   "prefab": "Ferry Depot",
+   "prefabConfirmed": true,
+   "size": [
+    12,
+    8
+   ],
+   "mode": "shore",
+   "warnings": [
+    "only 83% of the front half is on land",
+    "nearest built road or railway 75 m from the front: a road is needed"
+   ],
+   "ref": [
+    -304.0,
+    2704.0
+   ],
+   "x": -306.8,
+   "z": 2706.0,
+   "dx": 0.823,
+   "dz": -0.568,
+   "angle": 0.9667,
+   "angleDegrees": 55.4,
+   "moved": 26.0,
+   "corners": [
+    [
+     -360.4,
+     2684.6
+    ],
+    [
+     -305.9,
+     2763.6
+    ],
+    [
+     -253.2,
+     2727.3
+    ],
+    [
+     -307.8,
+     2648.3
+    ]
+   ],
+   "checks": {
+    "backWater": 1.0,
+    "frontLand": 0.83,
+    "backDepth": 2.6,
+    "connection": [
+     -247.6,
+     2665.1
+    ],
+    "connectionClear": 72.0,
+    "networkInLot": 0
+   },
+   "road": {
+    "front": [
+     -336.5,
+     2726.4
+    ],
+    "nearestRoadOrRail": 74.7
+   },
+   "water": {
+    "approach": [
+     -260.7,
+     2674.1
+    ],
+    "clear": 58.0,
+    "path": "Ferry Path"
+   },
+   "join": "Ferry Path",
+   "reach": {
+    "box": [
+     -48,
+     48,
+     -40,
+     32.0
+    ],
+    "corners": [
+     [
+      -367.0,
+      2689.2
+     ],
+     [
+      -312.5,
+      2768.2
+     ],
+     [
+      -253.2,
+      2727.3
+     ],
+     [
+      -307.8,
+      2648.3
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Days Bay ferry",
+   "role": "ferry stop",
+   "osm": "node/448053566",
+   "real": [
+    15501.0,
+    3049.6
+   ],
+   "prefab": "Ferry Pier",
+   "prefabConfirmed": true,
+   "size": [
+    4,
+    6
+   ],
+   "mode": "shore",
+   "warnings": [
+    "no shore within 375 m that fits"
+   ]
+  },
+  {
+   "name": "Matiu/Somes Island ferry",
+   "role": "ferry stop",
+   "osm": "node/1886189319",
+   "real": [
+    10700.7,
+    7268.1
+   ],
+   "prefab": "Ferry Pier",
+   "prefabConfirmed": true,
+   "size": [
+    4,
+    6
+   ],
+   "mode": "shore",
+   "warnings": [
+    "no shore within 375 m that fits"
+   ]
+  },
+  {
+   "name": "Seatoun ferry",
+   "role": "ferry stop",
+   "osm": "way/1092098172",
+   "real": [
+    6063.6,
+    -3346.6
+   ],
+   "prefab": "Ferry Pier",
+   "prefabConfirmed": true,
+   "size": [
+    4,
+    6
+   ],
+   "mode": "shore",
+   "warnings": [
+    "nearest built road or railway 537 m from the front: a road is needed"
+   ],
+   "ref": [
+    6016.0,
+    -3392.0
+   ],
+   "x": 6032.2,
+   "z": -3376.6,
+   "dx": 0.7358,
+   "dz": 0.6772,
+   "angle": 2.3148,
+   "angleDegrees": 132.6,
+   "moved": 43.0,
+   "corners": [
+    [
+     6025.3,
+     -3404.6
+    ],
+    [
+     6003.7,
+     -3381.1
+    ],
+    [
+     6039.0,
+     -3348.5
+    ],
+    [
+     6060.6,
+     -3372.1
+    ]
+   ],
+   "checks": {
+    "backWater": 1.0,
+    "frontLand": 1.0,
+    "backDepth": 3.6,
+    "connection": [
+     6079.2,
+     -3333.2
+    ],
+    "connectionClear": 80.0,
+    "networkInLot": 0
+   },
+   "road": {
+    "front": [
+     6011.5,
+     -3395.5
+    ],
+    "nearestRoadOrRail": 537.2
+   },
+   "water": {
+    "approach": [
+     6061.6,
+     -3349.5
+    ],
+    "clear": 58.0,
+    "path": "Ferry Path"
+   },
+   "join": "Ferry Path",
+   "reach": {
+    "box": [
+     -24,
+     24,
+     -32,
+     24.0
+    ],
+    "corners": [
+     [
+      6024.9,
+      -3415.9
+     ],
+     [
+      5992.4,
+      -3380.6
+     ],
+     [
+      6033.6,
+      -3342.7
+     ],
+     [
+      6066.1,
+      -3378.0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Petone ferry",
+   "role": "ferry stop",
+   "osm": "way/44388485",
+   "real": [
+    11186.1,
+    11703.2
+   ],
+   "prefab": "Ferry Pier",
+   "prefabConfirmed": true,
+   "size": [
+    4,
+    6
+   ],
+   "mode": "shore",
+   "warnings": [
+    "no shore within 450 m that fits"
+   ]
+  }
+ ],
+ "airport": {
+  "name": "Wellington Airport",
+  "role": "airport",
+  "prefab": "Airport",
+  "prefabConfirmed": true,
+  "size": [
+   16,
+   8
+  ],
+  "mode": "ground",
+  "anchor": "runway",
+  "x": 3145.1,
+  "z": -4648.4,
+  "dx": 0.0503,
+  "dz": 0.9987,
+  "side": "right",
+  "runwayEnds": [
+   [
+    3067.6,
+    -6187.5
+   ],
+   [
+    3222.6,
+    -3109.4
+   ]
+  ],
+  "runwayLength": 3082.0,
+  "terminal": [
+   3755.9,
+   -5033.9
+  ],
+  "style": "building",
+  "warnings": [
+   "the asset's runway is 480 m, the real one 3082 m: centred on the real one",
+   "its paths and sub-buildings span 480 m, wider than the 128 m lot"
+  ],
+  "lot": {
+   "x": 3269.0,
+   "z": -4654.7,
+   "corners": [
+    [
+     3304.1,
+     -4592.4
+    ],
+    [
+     3297.7,
+     -4720.2
+    ],
+    [
+     3233.8,
+     -4717.0
+    ],
+    [
+     3240.2,
+     -4589.1
+    ]
+   ]
+  },
+  "reach": {
+   "box": [
+    -240,
+    240,
+    -56,
+    124
+   ],
+   "corners": [
+    [
+     3336.9,
+     -4417.8
+    ],
+    [
+     3312.8,
+     -4897.2
+    ],
+    [
+     3133.0,
+     -4888.1
+    ],
+    [
+     3157.2,
+     -4408.7
+    ]
+   ]
+  }
+ },
+ "paths": [
+  {
+   "name": "Ship Path 1 from the map edge",
+   "net": "Ship Path",
+   "points": [
+    [
+     8609.6,
+     4037.6
+    ],
+    [
+     6768.0,
+     4048.0
+    ]
+   ],
+   "outside": "start",
+   "height": "surface",
+   "leastClear": 1997.0,
+   "needClear": 100.0,
+   "length": 1842.0
+  },
+  {
+   "name": "Ship Path 2 to Interislander terminal",
+   "net": "Ship Path",
+   "points": [
+    [
+     6768.0,
+     4048.0
+    ],
+    [
+     826.3,
+     5726.8
+    ]
+   ],
+   "outside": "none",
+   "height": "surface",
+   "leastClear": 107.0,
+   "needClear": 100.0,
+   "length": 6174.0
+  },
+  {
+   "name": "Ship Path 3",
+   "net": "Ship Path",
+   "points": [
+    [
+     6768.0,
+     4048.0
+    ],
+    [
+     6224.0,
+     4048.0
+    ]
+   ],
+   "outside": "none",
+   "height": "surface",
+   "leastClear": 1721.0,
+   "needClear": 100.0,
+   "length": 544.0
+  },
+  {
+   "name": "Ship Path 4",
+   "net": "Ship Path",
+   "points": [
+    [
+     6224.0,
+     4048.0
+    ],
+    [
+     5584.0,
+     4048.0
+    ]
+   ],
+   "outside": "none",
+   "height": "surface",
+   "leastClear": 1584.0,
+   "needClear": 100.0,
+   "length": 640.0
+  },
+  {
+   "name": "Ship Path 5 to Bluebridge terminal",
+   "net": "Ship Path",
+   "points": [
+    [
+     6224.0,
+     4048.0
+    ],
+    [
+     5008.0,
+     2832.0
+    ],
+    [
+     304.0,
+     2704.0
+    ],
+    [
+     176.0,
+     2928.0
+    ],
+    [
+     139.6,
+     3115.1
+    ]
+   ],
+   "outside": "none",
+   "height": "surface",
+   "leastClear": 58.0,
+   "needClear": 100.0,
+   "length": 6874.0
+  },
+  {
+   "name": "Ship Path 6 to CentrePort Aotea Quay",
+   "net": "Ship Path",
+   "points": [
+    [
+     5584.0,
+     4048.0
+    ],
+    [
+     991.3,
+     3869.3
+    ]
+   ],
+   "outside": "none",
+   "height": "surface",
+   "leastClear": 107.0,
+   "needClear": 100.0,
+   "length": 4596.0
+  },
+  {
+   "name": "Ship Path 7 to CentrePort container terminal",
+   "net": "Ship Path",
+   "points": [
+    [
+     5584.0,
+     4048.0
+    ],
+    [
+     1071.5,
+     3327.4
+    ]
+   ],
+   "outside": "none",
+   "height": "surface",
+   "leastClear": 107.0,
+   "needClear": 100.0,
+   "length": 4570.0
+  },
+  {
+   "name": "Ferry Path 1 from Queens Wharf ferry",
+   "net": "Ferry Path",
+   "points": [
+    [
+     -277.8,
+     2567.7
+    ],
+    [
+     -240.0,
+     2576.0
+    ]
+   ],
+   "outside": "none",
+   "height": "surface",
+   "leastClear": 48.0,
+   "needClear": 24.0,
+   "length": 39.0
+  },
+  {
+   "name": "Ferry Path 2 to East by West depot",
+   "net": "Ferry Path",
+   "points": [
+    [
+     -240.0,
+     2576.0
+    ],
+    [
+     -260.7,
+     2674.1
+    ]
+   ],
+   "outside": "none",
+   "height": "surface",
+   "leastClear": 48.0,
+   "needClear": 24.0,
+   "length": 100.0
+  },
+  {
+   "name": "Ferry Path 3 to Seatoun ferry",
+   "net": "Ferry Path",
+   "points": [
+    [
+     -240.0,
+     2576.0
+    ],
+    [
+     5776.0,
+     2544.0
+    ],
+    [
+     6640.0,
+     1680.0
+    ],
+    [
+     6960.0,
+     592.0
+    ],
+    [
+     6061.6,
+     -3349.5
+    ]
+   ],
+   "outside": "none",
+   "height": "surface",
+   "leastClear": 58.0,
+   "needClear": 24.0,
+   "length": 12415.0
+  },
+  {
+   "name": "Airplane Path to Wellington Airport",
+   "net": "Airplane Path",
+   "points": [
+    [
+     2946.1,
+     -8600.0
+    ],
+    [
+     3032.4,
+     -6886.6
+    ],
+    [
+     4655.5,
+     -6467.7
+    ],
+    [
+     4830.6,
+     -2990.1
+    ],
+    [
+     3257.8,
+     -2410.3
+    ]
+   ],
+   "outside": "start",
+   "height": "surface",
+   "leastClear": null,
+   "length": 8550.0
+  }
+ ],
+ "notes": [
+  "Shore buildings face their back (+z of the lot) to the water, as the building tool turns them.",
+  "Each harbour's dock links itself to the nearest Ship Path; each ferry stop's dock is joined to the nearest Ferry Path node with join=Ferry Path.",
+  "Paths and outside connections belong to the map, the buildings to a city."
+ ]
+}

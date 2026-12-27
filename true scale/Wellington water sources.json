@@ -1,0 +1,296 @@
+{
+  "note": "Water sources for the true-scale map (Wellington.png). Place them with: python scripts/water.py place. Heights in metres; the sea level is 40 m. rate is the editor's capacity (0 to 65535). The harbour sources were tested in the game on 5 December 2026: they hold Wellington Harbour at the sea level, which it can't keep on its own because the game evaporates water from every wet cell and the entrance can't let in enough to make up for it. The Hutt River sources were tested on the older Terrarium map, where they kept the river 1 to 3 m deep to Petone. On the LiDAR map the valley floor is 13 to 17 m lower and the riverbed is below the sea level from Melling down, so the sea fills the lower 4.4 km of channel, as the tide does in the real river. The source at the map edge now fills to 2.7 m above its bed, as before, and the three lower sources only top the tidal stretch up to the sea level. These new heights have not been tried in the game. On 5 December 2026 the LiDAR map was run in the game: with the simulation running the river fills 1 to 3 m deep and the sea fills Ohariu Bay and the south edge. Waves when the simulation starts or is sped up flooded the Petone river mouth and the SH2 shore near Ngauranga, so the source at the map edge was turned down to 44.5 m at 30000 and the source off Petone to 25000; after that no land outside the river channel flooded at normal speed (the 314 cells first counted were the upper riverbed, which sits above 41 m). Not yet tried at high speed.",
+  "replace_within": 500,
+  "sources": [
+    {
+      "name": "Hutt River, where it enters the map",
+      "x": 8575,
+      "z": 8307,
+      "target": 44.5,
+      "rate": 30000
+    },
+    {
+      "name": "Hutt River, 2.7 km down, in the tidal stretch",
+      "x": 6609,
+      "z": 6625,
+      "target": 40,
+      "rate": 30000
+    },
+    {
+      "name": "Hutt River, 3.9 km down, in the tidal stretch",
+      "x": 6620,
+      "z": 5474,
+      "target": 40,
+      "rate": 30000
+    },
+    {
+      "name": "Hutt River, 4.9 km down, above Petone",
+      "x": 6735,
+      "z": 4514,
+      "target": 40,
+      "rate": 30000
+    },
+    {
+      "name": "harbour, middle",
+      "x": 1152,
+      "z": 704,
+      "target": 40,
+      "rate": 65535
+    },
+    {
+      "name": "harbour, south-east",
+      "x": 4592,
+      "z": -4400,
+      "target": 40,
+      "rate": 65535
+    },
+    {
+      "name": "harbour, east",
+      "x": 6816,
+      "z": 1248,
+      "target": 40,
+      "rate": 65535
+    },
+    {
+      "name": "harbour, off Petone",
+      "x": 3664,
+      "z": 4304,
+      "target": 40,
+      "rate": 25000
+    },
+    {
+      "name": "harbour, south-west",
+      "x": -624,
+      "z": -2768,
+      "target": 40,
+      "rate": 65535
+    },
+    {
+      "name": "harbour, east of the middle",
+      "x": 4176,
+      "z": -976,
+      "target": 40,
+      "rate": 65535
+    },
+    {
+      "name": "harbour, west",
+      "x": -2176,
+      "z": 224,
+      "target": 40,
+      "rate": 65535
+    },
+    {
+      "name": "harbour, south",
+      "x": 1728,
+      "z": -4400,
+      "target": 40,
+      "rate": 65535
+    }
+  ],
+  "river_pins": {
+    "note": "Pins for the Hutt River, from scripts/water_design.py: one natural source on one water-grid vertex each, rate 220 (radius 15.9 m, so it acts on that cell alone), holding the designed surface (bed + 1.5 m, at least 0.5 m under the lower bank, never rising downstream). Place them instead of the four wide Hutt River sources with python scripts/water.py place --pins, after python scripts/water.py fill. Designed offline on 5 December 2026 and not yet tried in the game; place --pins designs them again on the game's own ground and places those, so these are for comparison.",
+    "rate": 220,
+    "depth": 1.5,
+    "freeboard": 0.5,
+    "pins": [
+      {
+        "x": 8544.0,
+        "z": 8272.0,
+        "target": 43.83,
+        "s": 80
+      },
+      {
+        "x": 8480.0,
+        "z": 8224.0,
+        "target": 43.53,
+        "s": 160
+      },
+      {
+        "x": 8416.0,
+        "z": 8176.0,
+        "target": 43.33,
+        "s": 240
+      },
+      {
+        "x": 8352.0,
+        "z": 8128.0,
+        "target": 43.03,
+        "s": 320
+      },
+      {
+        "x": 8288.0,
+        "z": 8080.0,
+        "target": 43.02,
+        "s": 400
+      },
+      {
+        "x": 8240.0,
+        "z": 8032.0,
+        "target": 42.92,
+        "s": 480
+      },
+      {
+        "x": 8176.0,
+        "z": 7968.0,
+        "target": 42.84,
+        "s": 560
+      },
+      {
+        "x": 8112.0,
+        "z": 7920.0,
+        "target": 42.61,
+        "s": 640
+      },
+      {
+        "x": 8048.0,
+        "z": 7872.0,
+        "target": 42.59,
+        "s": 720
+      },
+      {
+        "x": 7984.0,
+        "z": 7840.0,
+        "target": 42.19,
+        "s": 800
+      },
+      {
+        "x": 7904.0,
+        "z": 7792.0,
+        "target": 42.06,
+        "s": 880
+      },
+      {
+        "x": 7840.0,
+        "z": 7760.0,
+        "target": 42.06,
+        "s": 960
+      },
+      {
+        "x": 7760.0,
+        "z": 7728.0,
+        "target": 41.95,
+        "s": 1040
+      },
+      {
+        "x": 7696.0,
+        "z": 7696.0,
+        "target": 41.88,
+        "s": 1120
+      },
+      {
+        "x": 7616.0,
+        "z": 7664.0,
+        "target": 41.88,
+        "s": 1200
+      },
+      {
+        "x": 7552.0,
+        "z": 7616.0,
+        "target": 41.88,
+        "s": 1280
+      },
+      {
+        "x": 7504.0,
+        "z": 7552.0,
+        "target": 41.72,
+        "s": 1360
+      },
+      {
+        "x": 7456.0,
+        "z": 7488.0,
+        "target": 41.36,
+        "s": 1439
+      },
+      {
+        "x": 7408.0,
+        "z": 7424.0,
+        "target": 41.3,
+        "s": 1519
+      },
+      {
+        "x": 7360.0,
+        "z": 7376.0,
+        "target": 41.28,
+        "s": 1599
+      },
+      {
+        "x": 7296.0,
+        "z": 7328.0,
+        "target": 41.28,
+        "s": 1679
+      },
+      {
+        "x": 7232.0,
+        "z": 7264.0,
+        "target": 41.16,
+        "s": 1759
+      },
+      {
+        "x": 7168.0,
+        "z": 7216.0,
+        "target": 40.89,
+        "s": 1839
+      },
+      {
+        "x": 7104.0,
+        "z": 7168.0,
+        "target": 40.84,
+        "s": 1919
+      },
+      {
+        "x": 7056.0,
+        "z": 7104.0,
+        "target": 40.84,
+        "s": 1999
+      },
+      {
+        "x": 6992.0,
+        "z": 7056.0,
+        "target": 40.59,
+        "s": 2079
+      },
+      {
+        "x": 6928.0,
+        "z": 7008.0,
+        "target": 40.56,
+        "s": 2159
+      },
+      {
+        "x": 6864.0,
+        "z": 6960.0,
+        "target": 40.56,
+        "s": 2239
+      },
+      {
+        "x": 6800.0,
+        "z": 6928.0,
+        "target": 40.42,
+        "s": 2319
+      },
+      {
+        "x": 6736.0,
+        "z": 6880.0,
+        "target": 40.42,
+        "s": 2399
+      },
+      {
+        "x": 6672.0,
+        "z": 6816.0,
+        "target": 40.42,
+        "s": 2479
+      },
+      {
+        "x": 6640.0,
+        "z": 6752.0,
+        "target": 40.42,
+        "s": 2559
+      },
+      {
+        "x": 6608.0,
+        "z": 6672.0,
+        "target": 40.42,
+        "s": 2639
+      }
+    ]
+  }
+}

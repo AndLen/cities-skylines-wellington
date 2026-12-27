@@ -1,0 +1,958 @@
+{
+ "note": "made by scripts/make_stations.py; send with --place",
+ "stations": [
+  {
+   "name": "Crofton Downs",
+   "osm": "node/1566551335",
+   "lat": -41.2550456,
+   "lon": 174.7664938,
+   "x": -1926.4,
+   "z": 7312.8,
+   "railway": "station",
+   "line": "Johnsonville",
+   "prefab": "Train Station",
+   "role": "through",
+   "anchor": "centre",
+   "real": {
+    "source": "Metlink platforms CROF",
+    "x": -1925.8,
+    "z": 7313.6
+   },
+   "distance": 10.2,
+   "trackLength": 144.0,
+   "x0": -1964.14,
+   "z0": 7159.18,
+   "dx": 0.0129,
+   "dz": 0.9999,
+   "side": "left",
+   "margin": 30.0,
+   "y": 119.23,
+   "shift": -164.0,
+   "offset": {
+    "along": -154.9,
+    "across": 36.4,
+    "distance": 159.1
+   },
+   "building": {
+    "x": -1972.1,
+    "z": 7159.3,
+    "angleDegrees": 89.3
+   },
+   "cut": {
+    "segments": 4,
+    "metres": 277.0
+   },
+   "joins": [
+    {
+     "from": [
+      -1965.1,
+      7087.2
+     ],
+     "node": 137,
+     "to": [
+      -1942.3,
+      116.7,
+      7023.32
+     ],
+     "length": 68.6,
+     "minRadius": 157.0,
+     "piece": "Train Track",
+     "grade": 0.056
+    },
+    {
+     "from": [
+      -1963.2,
+      7231.2
+     ],
+     "node": 141,
+     "to": [
+      -1945.6,
+      121.6,
+      7293.69
+     ],
+     "length": 65.3,
+     "minRadius": 163.0,
+     "piece": "Train Track Elevated",
+     "grade": 0.055
+    }
+   ],
+   "ground": {
+    "meanOff": 2.0,
+    "dig": 9.4,
+    "fill": 4.0,
+    "sea": 0.0
+   },
+   "joinRadiusLimit": 150.0,
+   "joinMode": "all",
+   "unjoinedEnds": [],
+   "nearPlatform": {
+    "x0": -1928.86,
+    "z0": 7310.5,
+    "dx": 0.4343,
+    "dz": 0.9008,
+    "side": "left",
+    "anchor": "centre",
+    "margin": 30.0,
+    "y": 123.01,
+    "offsetFromPlatform": 4.4,
+    "problems": [
+     "takes out Train Track Elevated",
+     "a join curves at 59 m radius",
+     "a join climbs 8.7 %"
+    ],
+    "joins": [
+     {
+      "from": [
+       -1960.1,
+       7245.6
+      ],
+      "node": 139,
+      "to": [
+       -1971.2,
+       119.3,
+       7178.8
+      ],
+      "length": 68.2,
+      "minRadius": 154.0,
+      "piece": "Train Track",
+      "grade": 0.083
+     },
+     {
+      "from": [
+       -1897.6,
+       7375.4
+      ],
+      "node": 143,
+      "to": [
+       -1854.8,
+       126.4,
+       7416.45
+      ],
+      "length": 60.1,
+      "minRadius": 59.0,
+      "piece": "Train Track Elevated",
+      "grade": 0.087
+     }
+    ]
+   },
+   "access": {
+    "front": [
+     [
+      -2005.0,
+      7095.7
+     ],
+     [
+      -2003.3,
+      7223.7
+     ]
+    ],
+    "y": 119.23,
+    "frontGround": [
+     122.7,
+     128.9
+    ],
+    "kind": "link",
+    "road": "Basic Road",
+    "link": [
+     [
+      -2003.3,
+      7223.7,
+      119.23
+     ],
+     [
+      -2027.0,
+      7275.3,
+      124.91
+     ]
+    ],
+    "length": 56.8,
+    "grade": 0.1,
+    "roadY": 124.91,
+    "earth": 3.5
+   },
+   "good": true,
+   "problems": [],
+   "warnings": [
+    "159 m from the real platform",
+    "a join climbs 5.6 %, over the build's 4 % for the railway"
+   ],
+   "throat": null
+  },
+  {
+   "name": "Ngaio",
+   "osm": "way/153930401",
+   "lat": -41.2513117,
+   "lon": 174.7715302,
+   "x": -1294.6,
+   "z": 7936.3,
+   "railway": "station",
+   "line": "Johnsonville",
+   "prefab": "Train Station",
+   "role": "through",
+   "anchor": "centre",
+   "real": {
+    "source": "Metlink platforms NGAI1,NGAI2",
+    "x": -1253.4,
+    "z": 7993.2
+   },
+   "distance": 4.1,
+   "trackLength": 144.0,
+   "x0": -1254.29,
+   "z0": 7996.37,
+   "dx": 0.5663,
+   "dz": 0.8242,
+   "side": "right",
+   "margin": 50.0,
+   "y": 135.26,
+   "shift": 4.0,
+   "offset": {
+    "along": 2.1,
+    "across": 2.5,
+    "distance": 3.3
+   },
+   "building": {
+    "x": -1247.7,
+    "z": 7991.8,
+    "angleDegrees": 235.5
+   },
+   "cut": {
+    "segments": 5,
+    "metres": 334.0
+   },
+   "joins": [
+    {
+     "from": [
+      -1213.5,
+      8055.7
+     ],
+     "node": 161,
+     "to": [
+      -1142.5,
+      136.6,
+      8157.42
+     ],
+     "length": 124.1,
+     "minRadius": 274.0,
+     "piece": "Train Track Elevated",
+     "grade": 0.016
+    },
+    {
+     "from": [
+      -1295.1,
+      7937.0
+     ],
+     "node": 170,
+     "to": [
+      -1331.7,
+      134.8,
+      7881.98
+     ],
+     "length": 66.1,
+     "minRadius": 876.0,
+     "piece": "Train Track",
+     "grade": 0.012
+    }
+   ],
+   "ground": {
+    "meanOff": 1.4,
+    "dig": 0.6,
+    "fill": 9.2,
+    "sea": 0.0
+   },
+   "joinRadiusLimit": 132.0,
+   "joinMode": "all",
+   "unjoinedEnds": [],
+   "nearPlatform": null,
+   "access": {
+    "front": [
+     [
+      -1185.1,
+      8026.5
+     ],
+     [
+      -1257.6,
+      7921.0
+     ]
+    ],
+    "y": 135.26,
+    "frontGround": [
+     125.2,
+     131.4
+    ],
+    "kind": "front on a built road",
+    "road": "Basic Road",
+    "length": 0.0,
+    "grade": 0.0,
+    "link": null,
+    "roadY": 125.71
+   },
+   "good": true,
+   "problems": [],
+   "warnings": [],
+   "throat": null
+  },
+  {
+   "name": "Ngauranga",
+   "osm": "node/10845702127",
+   "lat": -41.2486331,
+   "lon": 174.8136197,
+   "x": 3985.5,
+   "z": 8383.5,
+   "railway": "station",
+   "line": "Hutt Valley",
+   "prefab": "Train Station",
+   "role": "through",
+   "anchor": "centre",
+   "real": {
+    "source": "Metlink platforms NGAU",
+    "x": 3909.3,
+    "z": 8315.9
+   },
+   "distance": 4.5,
+   "trackLength": 144.0,
+   "x0": 3909.7,
+   "z0": 8322.37,
+   "dx": -0.8296,
+   "dz": -0.5583,
+   "side": "right",
+   "margin": 30.0,
+   "y": 45.22,
+   "shift": -4.0,
+   "offset": {
+    "along": -3.9,
+    "across": -5.1,
+    "distance": 6.4
+   },
+   "building": {
+    "x": 3905.2,
+    "z": 8329.0,
+    "angleDegrees": 33.9
+   },
+   "cut": {
+    "segments": 3,
+    "metres": 240.0
+   },
+   "joins": [
+    {
+     "from": [
+      3850.0,
+      8282.2
+     ],
+     "node": 9,
+     "to": [
+      3804.8,
+      45.3,
+      8252.27
+     ],
+     "length": 54.2,
+     "minRadius": 407.0,
+     "piece": "Train Track",
+     "grade": 0.002
+    },
+    {
+     "from": [
+      3969.4,
+      8362.6
+     ],
+     "node": 6,
+     "to": [
+      4004.0,
+      45.2,
+      8386.72
+     ],
+     "length": 42.2,
+     "minRadius": 261.0,
+     "piece": "Train Track",
+     "grade": 0.0
+    }
+   ],
+   "ground": {
+    "meanOff": 0.6,
+    "dig": 1.2,
+    "fill": 1.9,
+    "sea": 0.0
+   },
+   "joinRadiusLimit": 150.0,
+   "joinMode": "all",
+   "unjoinedEnds": [],
+   "nearPlatform": null,
+   "access": {
+    "front": [
+     [
+      3834.3,
+      8319.8
+     ],
+     [
+      3940.5,
+      8391.3
+     ]
+    ],
+    "y": 45.22,
+    "frontGround": [
+     46.8,
+     48.0
+    ],
+    "kind": "link",
+    "road": "Small 3 Lane 1 Way Road",
+    "link": [
+     [
+      3940.5,
+      8391.3,
+      45.22
+     ],
+     [
+      4052.6,
+      8490.6,
+      45.24
+     ]
+    ],
+    "length": 149.8,
+    "grade": 0.0,
+    "roadY": 45.24,
+    "earth": 4.1
+   },
+   "good": true,
+   "problems": [],
+   "warnings": [],
+   "throat": null
+  },
+  {
+   "name": "Wellington",
+   "osm": "way/5184061",
+   "lat": -41.278864,
+   "lon": 174.7803944,
+   "x": -182.6,
+   "z": 3335.6,
+   "railway": "station",
+   "line": "main",
+   "prefab": "End of the line Trainstation",
+   "role": "terminus",
+   "anchor": "end",
+   "real": {
+    "source": "Metlink platforms WELL9,WELL8,WELL6,WELL2,WELL5,WELL4,WELL1,WELL7,WELL3",
+    "x": -114.7,
+    "z": 3407.1
+   },
+   "distance": 32.8,
+   "trackLength": 153.0,
+   "x0": -155.44,
+   "z0": 3337.88,
+   "dx": -0.6001,
+   "dz": -0.8,
+   "side": "any",
+   "margin": 240,
+   "y": 43.62,
+   "shift": 30.0,
+   "offset": {
+    "along": 3.3,
+    "across": 8.9,
+    "distance": 9.5
+   },
+   "building": {
+    "x": -159.6,
+    "z": 3332.3,
+    "angleDegrees": 143.1
+   },
+   "cut": {
+    "segments": 6,
+    "metres": 481.0
+   },
+   "joins": [],
+   "ground": {
+    "meanOff": 0.3,
+    "dig": 1.0,
+    "fill": 0.0,
+    "sea": 0.0
+   },
+   "joinRadiusLimit": 150.0,
+   "joinMode": "throat",
+   "unjoinedEnds": [],
+   "nearPlatform": null,
+   "access": {
+    "front": [
+     [
+      -132.4,
+      3261.9
+     ],
+     [
+      -234.8,
+      3338.7
+     ]
+    ],
+    "y": 43.62,
+    "frontGround": [
+     44.2,
+     44.6
+    ],
+    "kind": "link",
+    "road": "Basic Road",
+    "link": [
+     [
+      -234.8,
+      3338.7,
+      43.62
+     ],
+     [
+      -266.3,
+      3352.6,
+      45.68
+     ]
+    ],
+    "length": 34.4,
+    "grade": 0.06,
+    "roadY": 45.68,
+    "earth": 0.6
+   },
+   "good": true,
+   "problems": [],
+   "warnings": [
+    "all 6 platform tracks joined by a throat of 4 turnouts (joins=throat), new and not yet tried in the game"
+   ],
+   "throat": {
+    "margin": 240,
+    "trunkTrack": 2,
+    "ladderAngle": 25.0,
+    "outerBranch": 32.0,
+    "problems": [],
+    "checks": {
+     "worstTurn": 25.0,
+     "leastSpan": 7.6,
+     "nodeTypes": {
+      "Q": "Junction",
+      "J1": "Junction",
+      "J0": "Bend",
+      "J3": "Junction",
+      "J4": "Junction",
+      "J5": "Bend"
+     },
+     "longestCut": 24.6,
+     "closest": 12.4,
+     "roadUnder": 0,
+     "trunkRadius": 282.0,
+     "steepest": 0.0,
+     "dig": 0.7,
+     "fill": 0.0,
+     "length": 860.0,
+     "pieces": 17,
+     "turnouts": 4
+    },
+    "loose": 158,
+    "nodes": {
+     "E0": [
+      -31.63,
+      43.62,
+      3436.27
+     ],
+     "E1": [
+      -44.43,
+      43.62,
+      3445.87
+     ],
+     "E2": [
+      -57.23,
+      43.62,
+      3455.47
+     ],
+     "E3": [
+      -70.03,
+      43.62,
+      3465.08
+     ],
+     "E4": [
+      -82.83,
+      43.62,
+      3474.68
+     ],
+     "E5": [
+      -95.63,
+      43.62,
+      3484.28
+     ],
+     "L": [
+      138.29,
+      43.61,
+      3688.58
+     ],
+     "Q": [
+      23.74,
+      43.61,
+      3563.42
+     ],
+     "n1": [
+      -16.75,
+      43.62,
+      3509.45
+     ],
+     "J1": [
+      15.95,
+      43.62,
+      3526.37
+     ],
+     "n2": [
+      -14.24,
+      43.62,
+      3486.12
+     ],
+     "J0": [
+      8.16,
+      43.62,
+      3489.32
+     ],
+     "J3": [
+      -9.65,
+      43.62,
+      3545.57
+     ],
+     "n3": [
+      -39.84,
+      43.62,
+      3505.32
+     ],
+     "J4": [
+      -43.04,
+      43.62,
+      3527.72
+     ],
+     "J5": [
+      -76.43,
+      43.62,
+      3509.88
+     ],
+     "n4": [
+      61.37,
+      43.61,
+      3606.42
+     ],
+     "n5": [
+      100.7,
+      43.61,
+      3645.56
+     ]
+    },
+    "kinds": {
+     "E0": "E",
+     "E1": "E",
+     "E2": "E",
+     "E3": "E",
+     "E4": "E",
+     "E5": "E",
+     "L": "L",
+     "Q": "J",
+     "n1": "N",
+     "J1": "J",
+     "n2": "N",
+     "J0": "B",
+     "J3": "J",
+     "n3": "N",
+     "J4": "J",
+     "J5": "B",
+     "n4": "N",
+     "n5": "N"
+    },
+    "platforms": [
+     [
+      [
+       -31.63,
+       3436.27
+      ],
+      [
+       -123.44,
+       3313.88
+      ]
+     ],
+     [
+      [
+       -44.43,
+       3445.87
+      ],
+      [
+       -136.24,
+       3323.48
+      ]
+     ],
+     [
+      [
+       -57.23,
+       3455.47
+      ],
+      [
+       -149.04,
+       3333.08
+      ]
+     ],
+     [
+      [
+       -70.03,
+       3465.08
+      ],
+      [
+       -161.84,
+       3342.68
+      ]
+     ],
+     [
+      [
+       -82.83,
+       3474.68
+      ],
+      [
+       -174.64,
+       3352.28
+      ]
+     ],
+     [
+      [
+       -95.63,
+       3484.28
+      ],
+      [
+       -187.44,
+       3361.88
+      ]
+     ]
+    ],
+    "pieces": [
+     {
+      "a": "Q",
+      "b": "n1",
+      "ad": [
+       -0.60005,
+       -0.79996
+      ],
+      "dd": [
+       0.60005,
+       0.79996
+      ],
+      "length": 67.5,
+      "grade": 0.0
+     },
+     {
+      "a": "n1",
+      "b": "E2",
+      "ad": [
+       -0.60005,
+       -0.79996
+      ],
+      "dd": [
+       0.60005,
+       0.79996
+      ],
+      "length": 67.5,
+      "grade": 0.0
+     },
+     {
+      "a": "Q",
+      "b": "J1",
+      "ad": [
+       -0.20575,
+       -0.9786
+      ],
+      "dd": [
+       0.20575,
+       0.9786
+      ],
+      "length": 37.9,
+      "grade": 0.0
+     },
+     {
+      "a": "J1",
+      "b": "n2",
+      "ad": [
+       -0.60005,
+       -0.79996
+      ],
+      "dd": [
+       0.60005,
+       0.79996
+      ],
+      "length": 50.3,
+      "grade": 0.0
+     },
+     {
+      "a": "n2",
+      "b": "E1",
+      "ad": [
+       -0.60005,
+       -0.79996
+      ],
+      "dd": [
+       0.60005,
+       0.79996
+      ],
+      "length": 50.3,
+      "grade": 0.0
+     },
+     {
+      "a": "J1",
+      "b": "J0",
+      "ad": [
+       -0.20575,
+       -0.9786
+      ],
+      "dd": [
+       0.20575,
+       0.9786
+      ],
+      "length": 37.9,
+      "grade": 0.0
+     },
+     {
+      "a": "J0",
+      "b": "E0",
+      "ad": [
+       -0.60005,
+       -0.79996
+      ],
+      "dd": [
+       0.60005,
+       0.79996
+      ],
+      "length": 66.3,
+      "grade": 0.0
+     },
+     {
+      "a": "Q",
+      "b": "J3",
+      "ad": [
+       -0.88191,
+       -0.47142
+      ],
+      "dd": [
+       0.88191,
+       0.47142
+      ],
+      "length": 37.9,
+      "grade": 0.0
+     },
+     {
+      "a": "J3",
+      "b": "n3",
+      "ad": [
+       -0.60005,
+       -0.79996
+      ],
+      "dd": [
+       0.60005,
+       0.79996
+      ],
+      "length": 50.3,
+      "grade": 0.0
+     },
+     {
+      "a": "n3",
+      "b": "E3",
+      "ad": [
+       -0.60005,
+       -0.79996
+      ],
+      "dd": [
+       0.60005,
+       0.79996
+      ],
+      "length": 50.3,
+      "grade": 0.0
+     },
+     {
+      "a": "J3",
+      "b": "J4",
+      "ad": [
+       -0.88191,
+       -0.47142
+      ],
+      "dd": [
+       0.88191,
+       0.47142
+      ],
+      "length": 37.9,
+      "grade": 0.0
+     },
+     {
+      "a": "J4",
+      "b": "E4",
+      "ad": [
+       -0.60005,
+       -0.79996
+      ],
+      "dd": [
+       0.60005,
+       0.79996
+      ],
+      "length": 66.3,
+      "grade": 0.0
+     },
+     {
+      "a": "J4",
+      "b": "J5",
+      "ad": [
+       -0.88191,
+       -0.47142
+      ],
+      "dd": [
+       0.88191,
+       0.47142
+      ],
+      "length": 37.9,
+      "grade": 0.0
+     },
+     {
+      "a": "J5",
+      "b": "E5",
+      "ad": [
+       -0.60005,
+       -0.79996
+      ],
+      "dd": [
+       0.60005,
+       0.79996
+      ],
+      "length": 32.0,
+      "grade": 0.0
+     },
+     {
+      "a": "Q",
+      "b": "n4",
+      "ad": [
+       0.60005,
+       0.79996
+      ],
+      "dd": [
+       -0.70056,
+       -0.7136
+      ],
+      "length": 57.2,
+      "grade": 0.0
+     },
+     {
+      "a": "n4",
+      "b": "n5",
+      "ad": [
+       0.70056,
+       0.7136
+      ],
+      "dd": [
+       -0.70029,
+       -0.71386
+      ],
+      "length": 55.5,
+      "grade": 0.0
+     },
+     {
+      "a": "n5",
+      "b": "L",
+      "ad": [
+       0.70029,
+       0.71386
+      ],
+      "dd": [
+       -0.5992,
+       -0.8006
+      ],
+      "length": 57.2,
+      "grade": 0.0
+     }
+    ]
+   }
+  }
+ ],
+ "leftOut": []
+}
